@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZINH'S BOT ($ZINHS) — AI Discord Architect & Autopilot Monetization</title>
+  <meta name="description" content="24/7 AI Discord Server Architect (/construir) and Autopilot Community Monetization (/monetizar) in 5 languages. Backed by transparent Solana token $ZINHS with 2.5% creator supply locked on Streamflow." />
+  <meta property="og:title" content="ZINH'S BOT ($ZINHS) — AI Discord Architect & Autopilot Monetization" />
+  <meta property="og:description" content="Build anti-nuke Discord servers in seconds and monetize communities on autopilot in 5 languages." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script> 
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-[#090A0F] text-zinc-100 antialiased selection:bg-emerald-500/30 selection:text-emerald-200">
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 border-b border-white/10 bg-[#090A0F]/85 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="#" class="flex items-center gap-2.5 font-extrabold tracking-tight text-white">
+        <span class="w-8 h-8 rounded-lg bg-emerald-500 text-zinc-950 flex items-center justify-center font-mono font-bold text-sm">Z</span>
+        <span class="text-base sm:text-lg">ZINH'S BOT</span>
+        <span class="hidden sm:inline-block font-mono text-xs text-emerald-400 border border-emerald-500/30 bg-emerald-500/10 px-2 py-0.5 rounded">$ZINHS</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm text-zinc-400">
+        <a href="#architect" class="hover:text-white transition" data-i18n="nav_architect">AI Architect</a>
+        <a href="#monetize" class="hover:text-white transition" data-i18n="nav_monetize">Monetization</a>
+        <a href="#transparency" class="hover:text-white transition" data-i18n="nav_transparency">On-Chain Proof</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <div class="flex items-center rounded-lg border border-white/10 bg-zinc-900 p-0.5 text-xs font-mono">
+          <button id="btn-lang-en" type="button" class="px-2.5 py-1 rounded-md font-semibold transition cursor-pointer">EN</button>
+          <button id="btn-lang-pt" type="button" class="px-2.5 py-1 rounded-md font-semibold transition cursor-pointer">PT</button>
+        </div>
+        <a id="nav-x-link" href="https://x.com/ZINHS_" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center px-3 py-1.5 text-xs font-semibold rounded-lg border border-white/15 bg-zinc-900 hover:bg-zinc-800 text-zinc-100 transition">
+          @ZINHS_
+        </a>
+        <a id="nav-bot-link" href="#try-bot" class="inline-flex items-center px-3.5 py-1.5 text-xs font-semibold rounded-lg bg-emerald-500 hover:bg-emerald-400 text-zinc-950 transition whitespace-nowrap" data-i18n="cta_add_bot">
+          Add to Discord
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="relative overflow-hidden border-b border-white/10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 pt-16 pb-14 sm:pt-24 sm:pb-20">
+        <div class="max-w-3xl">
+          <div class="inline-flex items-center gap-2 text-xs font-mono text-emerald-400 mb-5">
+            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+            <span data-i18n="hero_eyebrow">24/7 Discord AI Ecosystem · 5 Languages (EN · PT · ES · DE · HI)</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-[1.12]" data-i18n="hero_title">
+            Build anti-nuke Discord servers in seconds and monetize on autopilot.
+          </h1>
+
+          <p class="mt-5 text-base sm:text-lg text-zinc-400 leading-relaxed" data-i18n="hero_subtitle">
+            ZINH'S BOT solves the two hardest problems for Discord community owners: hours of manual channel/permission setup and zero revenue from active members. Backed by the transparent $ZINHS community token on Solana.
+          </p>
+
+          <!-- CTAs -->
+          <div class="mt-8 flex flex-wrap items-center gap-3">
+            <a id="hero-pump-link" href="https://pump.fun" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-5 py-3 text-sm font-bold rounded-xl bg-emerald-500 hover:bg-emerald-400 text-zinc-950 transition">
+              <span data-i18n="hero_cta_pump">View $ZINHS on Pump.fun</span>
+            </a>
+            <a id="hero-x-link" href="https://x.com/ZINHS_" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-5 py-3 text-sm font-semibold rounded-xl border border-white/15 bg-zinc-900 hover:bg-zinc-800 text-white transition">
+              <span data-i18n="hero_cta_x">Follow @ZINHS_ on X</span>
+            </a>
+            <a id="hero-lock-link" href="#transparency" class="inline-flex items-center justify-center px-5 py-3 text-sm font-semibold rounded-xl border border-emerald-500/30 bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-300 transition">
+              <span data-i18n="hero_cta_lock">2.5% Locked Proof</span>
+            </a>
+          </div>
+
+          <!-- Official Contract Box -->
+          <div class="mt-8 p-4 rounded-xl border border-white/10 bg-zinc-900/70 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="min-w-0">
+              <div class="text-[11px] font-mono uppercase tracking-wider text-zinc-500" data-i18n="ca_label">Official Solana Contract (CA)</div>
+              <div id="ca-display" class="mt-1 font-mono text-xs sm:text-sm text-emerald-300 break-all">Launching soon on Pump.fun</div>
+            </div>
+            <button id="btn-copy-ca" type="button" class="shrink-0 px-4 py-2 text-xs font-semibold rounded-lg border border-white/15 bg-zinc-800 hover:bg-zinc-700 text-white transition cursor-pointer disabled:opacity-40" data-i18n="btn_copy">
+              Copy CA
+            </button>
+          </div>
+        </div>
+
+        <!-- Key Stats Bar -->
+        <div class="mt-12 pt-8 border-t border-white/10 grid grid-cols-2 md:grid-cols-4 gap-6 font-mono">
+          <div>
+            <div class="text-2xl sm:text-3xl font-bold text-white tabular-nums">5</div>
+            <div class="text-xs text-zinc-400 font-sans mt-1" data-i18n="stat_langs">Native Languages (Auto-Detect)</div>
+          </div>
+          <div>
+            <div class="text-2xl sm:text-3xl font-bold text-white tabular-nums">18–26</div>
+            <div class="text-xs text-zinc-400 font-sans mt-1" data-i18n="stat_channels">Anti-Nuke Channels in Seconds</div>
+          </div>
+          <div>
+            <div class="text-2xl sm:text-3xl font-bold text-white tabular-nums">7</div>
+            <div class="text-xs text-zinc-400 font-sans mt-1" data-i18n="stat_formats">Autopilot USD Revenue Formats</div>
+          </div>
+          <div>
+            <div class="text-2xl sm:text-3xl font-bold text-emerald-400 tabular-nums">2.5%</div>
+            <div class="text-xs text-zinc-400 font-sans mt-1" data-i18n="stat_lock">Creator Supply Locked On-Chain</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pillar 1: AI Server Architect (/construir) -->
+    <section id="architect" class="py-16 sm:py-20 border-b border-white/10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="max-w-2xl">
+          <div class="font-mono text-xs uppercase tracking-wider text-emerald-400">/construir</div>
+          <h2 class="mt-2 text-2xl sm:text-3xl font-bold text-white" data-i18n="arch_title">An AI Server Architect right inside Discord chat</h2>
+          <p class="mt-3 text-sm sm:text-base text-zinc-400 leading-relaxed" data-i18n="arch_desc">
+            Stop spending entire nights manually configuring channels and risking a single misconfigured permission that nukes your community.
+          </p>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="p-5 rounded-xl border border-white/10 bg-zinc-900/50">
+            <h3 class="text-sm font-bold text-white" data-i18n="arch_c1_t">Reads Before Acting</h3>
+            <p class="mt-2 text-xs text-zinc-400 leading-relaxed" data-i18n="arch_c1_d">Scans existing roles, categories, channels, slowmode, and settings before proposing a single change.</p>
+          </div>
+          <div class="p-5 rounded-xl border border-white/10 bg-zinc-900/50">
+            <h3 class="text-sm font-bold text-white" data-i18n="arch_c2_t">Full Blueprint in Seconds</h3>
+            <p class="mt-2 text-xs text-zinc-400 leading-relaxed" data-i18n="arch_c2_d">4 visual styles (Clean Modern, Luxury Agency, Cyber Creative, Executive Minimal) with 9–14 roles, 6–8 categories, 18–26 channels, and pinned cards.</p>
+          </div>
+          <div class="p-5 rounded-xl border border-white/10 bg-zinc-900/50">
+            <h3 class="text-sm font-bold text-white" data-i18n="arch_c3_t">Anti-Nuke Hardening</h3>
+            <p class="mt-2 text-xs text-zinc-400 leading-relaxed" data-i18n="arch_c3_d">Every role is created with locked permissions, closing @everyone exploits and adapting channels automatically.</p>
+          </div>
+          <div class="p-5 rounded-xl border border-white/10 bg-zinc-900/50">
+            <h3 class="text-sm font-bold text-white" data-i18n="arch_c4_t">Live Natural-Language Edits</h3>
+            <p class="mt-2 text-xs text-zinc-400 leading-relaxed" data-i18n="arch_c4_d">Just type "create a VIP area" or "adjust general chat slowmode". Unlock a 12-hour unlimited pass for R$2 (Pix) or 100% free via 2 quick ads.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pillar 2: Monetization (/monetizar & /automonetizar) -->
+    <section id="monetize" class="py-16 sm:py-20 border-b border-white/10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+          <div class="max-w-2xl">
+            <div class="font-mono text-xs uppercase tracking-wider text-emerald-400">/monetizar · /automonetizar</div>
+            <h2 class="mt-2 text-2xl sm:text-3xl font-bold text-white" data-i18n="mon_title">Autopilot USD monetization — zero VIP paywalls for members</h2>
+            <p class="mt-3 text-sm sm:text-base text-zinc-400 leading-relaxed" data-i18n="mon_desc">
+              Connect your own ad link directly in the bot dashboard with transparent revenue splits (100% of the 2nd ad on 2-ad locks; automatic 50/50 rotation on 1-ad locks). Run /automonetizar to analyze your server without deleting a single message.
+            </p>
+          </div>
+          <div class="text-xs font-mono text-zinc-300 border border-white/10 bg-zinc-900/70 rounded-xl px-4 py-3">
+            <div class="text-emerald-400 font-semibold" data-i18n="mon_split_title">Transparent Split</div>
+            <div class="mt-1 text-zinc-400" data-i18n="mon_split_desc">2-ad lock: 2nd ad 100% yours · 1-ad lock: 50/50 auto</div>
+          </div>
+        </div>
+
+        <!-- 7 Formats Table -->
+        <div class="mt-10 overflow-x-auto rounded-xl border border-white/10 bg-zinc-900/40">
+          <table class="w-full text-left border-collapse text-sm">
+            <thead>
+              <tr class="border-b border-white/10 bg-zinc-900/80 text-xs font-mono uppercase tracking-wider text-zinc-400">
+                <th class="py-3.5 px-4 sm:px-5" data-i18n="tbl_col_format">Format</th>
+                <th class="py-3.5 px-4 sm:px-5" data-i18n="tbl_col_desc">What it delivers inside your Discord</th>
+              </tr>
+            </thead>
+            <tbody id="formats-tbody" class="divide-y divide-white/10 text-xs sm:text-sm"></tbody>
+          </table>
+        </div>
+
+        <!-- Control & Member Flow -->
+        <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="p-5 rounded-xl border border-white/10 bg-zinc-900/40">
+            <div class="text-xs font-mono text-emerald-400 mb-1.5">24/7 AUTOMATION</div>
+            <h3 class="text-sm font-bold text-white" data-i18n="ctrl_1_t">Full Owner Dashboard & Immunity</h3>
+            <p class="mt-1.5 text-xs text-zinc-400 leading-relaxed" data-i18n="ctrl_1_d">Live views/clicks, live rule editing, audit logs, 1-click pause, and up to 10 immune roles (+ Owner, Admins, and Bots auto-protected).</p>
+          </div>
+          <div class="p-5 rounded-xl border border-white/10 bg-zinc-900/40">
+            <div class="text-xs font-mono text-emerald-400 mb-1.5">1-CLICK UNLOCK</div>
+            <h3 class="text-sm font-bold text-white" data-i18n="ctrl_2_t">Anti-Bypass & Instant Delivery</h3>
+            <p class="mt-1.5 text-xs text-zinc-400 leading-relaxed" data-i18n="ctrl_2_d">Members complete the protected countdown, receive roles or vault content automatically in Discord, and return straight to their channel.</p>
+          </div>
+          <div class="p-5 rounded-xl border border-white/10 bg-zinc-900/40">
+            <div class="text-xs font-mono text-emerald-400 mb-1.5">SAFE ROLLBACK</div>
+            <h3 class="text-sm font-bold text-white" data-i18n="ctrl_3_t">Global Auto-Language & Clean Reset</h3>
+            <p class="mt-1.5 text-xs text-zinc-400 leading-relaxed" data-i18n="ctrl_3_d">Detects each member's Discord language automatically and offers 1-click restoration of channel permissions whenever you disable a gate.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pillar 3: On-Chain Transparency ($ZINHS) -->
+    <section id="transparency" class="py-16 sm:py-20 border-b border-white/10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="max-w-2xl">
+          <div class="font-mono text-xs uppercase tracking-wider text-emerald-400" data-i18n="tr_eyebrow">On-Chain Transparency</div>
+          <h2 class="mt-2 text-2xl sm:text-3xl font-bold text-white" data-i18n="tr_title">Built for trust: 2.5% Creator Allocation Locked on Streamflow</h2>
+          <p class="mt-3 text-sm sm:text-base text-zinc-400 leading-relaxed" data-i18n="tr_desc">
+            $ZINHS is a fair-launch Solana token created on Pump.fun to support ZINH'S BOT's ongoing infrastructure and global growth. Every project wallet and lock contract is publicly verifiable on-chain.
+          </p>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="p-5 rounded-xl border border-white/10 bg-zinc-900/50">
+            <div class="text-xs font-mono text-zinc-500" data-i18n="tok_sup_l">Total Supply & Security</div>
+            <div class="mt-2 text-xl font-mono font-bold text-white">1,000,000,000</div>
+            <p class="mt-2 text-xs text-zinc-400 leading-relaxed" data-i18n="tok_sup_d">Fair launch on Pump.fun. Mint Authority & Freeze Authority permanently revoked. 0% buy/sell token tax.</p>
+          </div>
+
+          <div class="p-5 rounded-xl border border-emerald-500/30 bg-emerald-500/5">
+            <div class="text-xs font-mono text-emerald-400" data-i18n="tok_lock_l">Creator Allocation (2.5%)</div>
+            <div class="mt-2 text-xl font-mono font-bold text-white">25,000,000 $ZINHS</div>
+            <p class="mt-2 text-xs text-zinc-300 leading-relaxed" data-i18n="tok_lock_d">100% of the 2.5% creator reserve locked publicly in a non-cancelable Streamflow smart contract.</p>
+            <a id="streamflow-card-link" href="#transparency" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex items-center text-xs font-mono font-semibold text-emerald-400 hover:text-emerald-300 underline underline-offset-4">
+              <span id="streamflow-card-label" data-i18n="tok_lock_pending">Streamflow link published at launch</span>
+            </a>
+          </div>
+
+          <div class="p-5 rounded-xl border border-white/10 bg-zinc-900/50 space-y-3">
+            <div class="text-xs font-mono text-zinc-500" data-i18n="tok_wal_l">Public Project Wallets</div>
+            <div>
+              <div class="text-[11px] text-zinc-400" data-i18n="tok_wal_creator">Creator Wallet (Pump.fun)</div>
+              <div id="wallet-creator-display" class="font-mono text-xs text-zinc-200 break-all mt-0.5">—</div>
+            </div>
+            <div>
+              <div class="text-[11px] text-zinc-400" data-i18n="tok_wal_treasury">Locked Treasury Wallet</div>
+              <div id="wallet-treasury-display" class="font-mono text-xs text-zinc-200 break-all mt-0.5">—</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Try Bot CTA -->
+    <section id="try-bot" class="py-16">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center">
+        <h2 class="text-2xl sm:text-3xl font-bold text-white" data-i18n="try_title">Don't take our word for it — test it in 2 minutes</h2>
+        <p class="mt-3 text-sm sm:text-base text-zinc-400 max-w-2xl mx-auto leading-relaxed" data-i18n="try_desc">
+          Spin up a blank test Discord server, add ZINH'S BOT, and run /construir and /monetizar. Watch an entire anti-nuke community come alive before putting it anywhere near your main server.
+        </p>
+        <div class="mt-7 flex flex-wrap items-center justify-center gap-3">
+          <a id="footer-bot-link" href="https://x.com/ZINHS_" target="_blank" rel="noopener noreferrer" class="px-6 py-3 text-sm font-bold rounded-xl bg-emerald-500 hover:bg-emerald-400 text-zinc-950 transition" data-i18n="try_cta_bot">
+            Add ZINH'S BOT to Discord
+          </a>
+          <a id="footer-x-link" href="https://x.com/ZINHS_" target="_blank" rel="noopener noreferrer" class="px-6 py-3 text-sm font-semibold rounded-xl border border-white/15 bg-zinc-900 hover:bg-zinc-800 text-white transition">
+            X / Twitter (@ZINHS_)
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-white/10 py-8 text-xs text-zinc-500">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <div>© <span id="yr"></span> ZINH'S BOT ($ZINHS). <span data-i18n="foot_note">Digital assets carry high risk. Always verify contract addresses on-chain.</span></div>
+      <div class="flex items-center gap-4 font-mono">
+        <a id="foot-x" href="https://x.com/ZINHS_" target="_blank" rel="noopener noreferrer" class="hover:text-zinc-200">X (@ZINHS_)</a>
+        <a id="foot-pump" href="https://pump.fun" target="_blank" rel="noopener noreferrer" class="hover:text-zinc-200">Pump.fun</a>
+        <a id="foot-solscan" href="https://solscan.io" target="_blank" rel="noopener noreferrer" class="hover:text-zinc-200">Solscan</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // =========================================================================
+    // EDITE APENAS ESTES LINKS ANTES OU LOGO APÓS O LANÇAMENTO NA PUMP.FUN:
+    // =========================================================================
+    const SITE_CONFIG = {
+      contractAddress: '', // Cole aqui o CA da Pump.fun assim que lançar (ex: 'AbC...pump')
+      pumpFunUrl: 'https://pump.fun', // Cole aqui o link da sua moeda na Pump.fun
+      twitterUrl: 'https://x.com/ZINHS_', // Seu X oficial
+      discordInviteUrl: 'https://x.com/ZINHS_', // Cole aqui o link oficial de convite do ZINH'S BOT no Discord
+      streamflowLockUrl: '', // Cole aqui o link público da trava de 2,5% na Streamflow
+      creatorWallet: '8LLFwgsUjn9q549RffkoYywRbdSyJpL4anGJSEBxzfc4', // Endereço público da carteira criadora (Pump.fun)
+      treasuryWallet: 'HAvrvhwBueHy4rCzdCuDonPNdk1koMMFT9jtPG76PVF3', // Carteira que trava os 2,5% na Streamflow
+    };
+
+    const COPY = {
+      en: {
+        nav_architect: 'AI Architect',
+        nav_monetize: 'Monetization',
+        nav_transparency: 'On-Chain Proof',
+        cta_add_bot: 'Add to Discord',
+        hero_eyebrow: '24/7 Discord AI Ecosystem · 5 Languages (EN · PT · ES · DE · HI)',
+        hero_title: 'Build anti-nuke Discord servers in seconds and monetize on autopilot.',
+        hero_subtitle: "ZINH'S BOT solves the two hardest problems for Discord community owners: hours of manual channel/permission setup and zero revenue from active members. Supported by the transparent $ZINHS community token on Solana.",
+        hero_cta_pump: 'View $ZINHS on Pump.fun',
+        hero_cta_x: 'Follow @ZINHS_ on X',
+        hero_cta_lock: '2.5% Locked Proof',
+        ca_label: 'Official Solana Contract (CA)',
+        ca_soon: 'Launching soon on Pump.fun — check @ZINHS_ for official CA',
+        btn_copy: 'Copy CA',
+        btn_copied: 'Copied!',
+        stat_langs: 'Native Languages (Auto-Detect)',
+        stat_channels: 'Anti-Nuke Channels in Seconds',
+        stat_formats: 'Autopilot USD Revenue Formats',
+        stat_lock: 'Creator Supply Locked On-Chain',
+        arch_title: 'An AI Server Architect right inside Discord chat',
+        arch_desc: 'Stop spending entire nights manually configuring channels and risking a single misconfigured permission that nukes your community.',
+        arch_c1_t: 'Reads Before Acting',
+        arch_c1_d: 'Scans existing roles, categories, channels, slowmode, and settings before proposing any change.',
+        arch_c2_t: 'Full Blueprint in Seconds',
+        arch_c2_d: '4 visual styles (Clean Modern, Luxury Agency, Cyber Creative, Executive Minimal) with 9–14 roles, 6–8 categories, 18–26 channels, and pinned cards.',
+        arch_c3_t: 'Anti-Nuke Hardening',
+        arch_c3_d: 'Every role is born with properly locked permissions, closing @everyone exploits and auto-adapting channels.',
+        arch_c4_t: 'Live Natural-Language Edits',
+        arch_c4_d: 'Just ask in chat ("create a VIP area" or "adjust slowmode"). Unlock a 12-hour unlimited pass for R$2 (Pix) or 100% free via 2 short ads.',
+        mon_title: 'Autopilot USD monetization — zero VIP paywalls for members',
+        mon_desc: 'Connect your own ad link directly inside the bot dashboard with transparent splits (100% of the 2nd ad on 2-ad locks; automatic 50/50 rotation on 1-ad locks). Run /automonetizar to analyze your server without deleting a single message.',
+        mon_split_title: 'Transparent Split',
+        mon_split_desc: '2-ad lock: 2nd ad 100% yours · 1-ad lock: 50/50 auto',
+        tbl_col_format: 'Format',
+        tbl_col_desc: 'What it delivers inside your Discord',
+        formats: [
+          ['Secret Vault / Downloads', 'Protects links, files, coupons, or exclusive drops privately and DMs the reward right after unlock.'],
+          ['Temporary VIP Role', 'Grants a highlighted VIP role and private area for your chosen duration (hours, days, or fixed) and auto-expires.'],
+          ['Entry Gate / Verification', 'Newcomers complete a quick verification to access the server — earn on every verified join while blocking spam bots.'],
+          ['Inactive Reactivation (Instant)', 'Hides channels from inactive members and restores access after a quick ad; scales to thousands of members in seconds.'],
+          ['Sponsored Giveaway / Event', 'Issues verified tickets to participants and draws a random winner with one click.'],
+          ['Sponsored Promo Channel', 'Keeps the promo channel locked and grants temporary posting permission after ad completion, auto-revoking afterwards.'],
+          ['Free AI Mode', 'Describe any monetization mechanic in plain text and the AI builds the flow, writes cards, and prepares up to 4 extra channels.'],
+        ],
+        ctrl_1_t: 'Full Owner Dashboard & Immunity',
+        ctrl_1_d: 'Live views/clicks, live rule editing, audit logs, 1-click pause, and up to 10 immune roles (+ Owner, Admins, and Bots auto-protected).',
+        ctrl_2_t: 'Anti-Bypass & Instant Delivery',
+        ctrl_2_d: 'Members complete the protected countdown, receive roles or vault content automatically in Discord, and return straight to their channel.',
+        ctrl_3_t: 'Global Auto-Language & Clean Reset',
+        ctrl_3_d: "Detects each member's Discord language automatically and offers 1-click restoration of channel permissions whenever you disable a gate.",
+        tr_eyebrow: 'On-Chain Transparency',
+        tr_title: 'Built for trust: 2.5% Creator Allocation Locked on Streamflow',
+        tr_desc: "$ZINHS is a fair-launch Solana token created on Pump.fun to support ZINH'S BOT's ongoing infrastructure and global growth. Every project wallet and lock contract is publicly verifiable on-chain.",
+        tok_sup_l: 'Total Supply & Security',
+        tok_sup_d: 'Fair launch on Pump.fun. Mint Authority & Freeze Authority permanently revoked. 0% buy/sell token tax.',
+        tok_lock_l: 'Creator Allocation (2.5%)',
+        tok_lock_d: '100% of the 2.5% creator reserve locked publicly in a non-cancelable Streamflow smart contract.',
+        tok_lock_pending: 'Streamflow proof link published at launch',
+        tok_lock_ready: 'Verify 2.5% Lock on Streamflow →',
+        tok_wal_l: 'Public Project Wallets',
+        tok_wal_creator: 'Creator Wallet (Pump.fun)',
+        tok_wal_treasury: 'Locked Treasury Wallet',
+        try_title: "Don't take our word for it — test it in 2 minutes",
+        try_desc: "Create a blank test Discord server, add ZINH'S BOT, and run /construir and /monetizar. Watch an entire anti-nuke community come alive before touching your main server.",
+        try_cta_bot: "Add ZINH'S BOT to Discord",
+        foot_note: 'Digital assets carry high risk. Always verify contract addresses on-chain.',
+      },
+      pt: {
+        nav_architect: 'Arquiteto IA',
+        nav_monetize: 'Monetização',
+        nav_transparency: 'Prova On-Chain',
+        cta_add_bot: 'Adicionar no Discord',
+        hero_eyebrow: 'Ecossistema IA 24/7 no Discord · 5 Idiomas (PT · EN · ES · DE · HI)',
+        hero_title: 'Monte servidores blindados no Discord em segundos e monetize no piloto automático.',
+        hero_subtitle: "O ZINH'S BOT resolve as duas maiores dores de quem administra comunidades no Discord: horas configurando canais/permissões na mão e zero retorno financeiro dos membros. Apoiado pelo token transparente $ZINHS na Solana.",
+        hero_cta_pump: 'Ver $ZINHS na Pump.fun',
+        hero_cta_x: 'Seguir @ZINHS_ no X',
+        hero_cta_lock: 'Prova dos 2,5% Travados',
+        ca_label: 'Contrato Oficial Solana (CA)',
+        ca_soon: 'Lançamento em breve na Pump.fun — acompanhe no @ZINHS_',
+        btn_copy: 'Copiar CA',
+        btn_copied: 'Copiado!',
+        stat_langs: 'Idiomas Nativos (Detecção Auto)',
+        stat_channels: 'Canais Blindados em Segundos',
+        stat_formats: 'Formatos de Monetização em Dólar',
+        stat_lock: 'Reserva do Criador Travada On-Chain',
+        arch_title: 'Um Arquiteto de Servidores IA direto no chat do Discord',
+        arch_desc: 'Pare de perder madrugadas configurando permissões menu por menu e correndo o risco de deixar uma brecha que derrube seu servidor.',
+        arch_c1_t: 'Leitura Real Antes de Agir',
+        arch_c1_d: 'Analisa cargos, categorias, canais, modo lento e configurações atuais antes de propor qualquer mudança.',
+        arch_c2_t: 'Servidor Completo em Segundos',
+        arch_c2_d: '4 estilos visuais (Moderno Clean, Agência/Luxo, Cyber/Criativo e Minimalista Executivo) com 9–14 cargos, 6–8 categorias, 18–26 canais e cartões fixados.',
+        arch_c3_t: 'Blindagem Contra Nuke',
+        arch_c3_d: 'Cada cargo nasce com permissões travadas corretamente, eliminando brechas no @everyone e adaptando canais especiais.',
+        arch_c4_t: 'Edição ao Vivo no Chat',
+        arch_c4_d: 'Peça em texto livre ("cria uma área VIP", "ajusta o modo lento"). Passe de 12h ilimitadas por R$ 2,00 no Pix ou 100% grátis vendo 2 anúncios.',
+        mon_title: 'Monetização em dólar no piloto automático — sem cobrar mensalidade VIP',
+        mon_desc: 'Conecte seu próprio link de anúncios direto no painel do bot com divisão transparente (100% do 2º anúncio nas travas de 2 anúncios; alternância 50/50 automática nas travas de 1 anúncio). Use /automonetizar sem apagar nenhuma mensagem.',
+        mon_split_title: 'Divisão Transparente',
+        mon_split_desc: 'Trava de 2 anúncios: 2º anúncio 100% seu · 1 anúncio: 50/50 auto',
+        tbl_col_format: 'Formato',
+        tbl_col_desc: 'O que ele entrega no seu servidor',
+        formats: [
+          ['Cofre de Downloads / Conteúdo Secreto', 'Protege links, arquivos, cupons ou materiais exclusivos com sigilo e entrega no privado só após o desbloqueio.'],
+          ['Cargo VIP Temporário', 'Libera cargo VIP destacado e área privada pelo prazo escolhido (horas, dias ou fixo) e remove o cargo sozinho ao vencer.'],
+          ['Portão de Entrada / Verificação', 'Recém-chegados concluem uma verificação rápida para acessar o servidor — gera receita a cada entrada e barra bots de spam.'],
+          ['Reativação de Inativos (Instantâneo)', 'Oculta canais de quem fica ausente e devolve o acesso após um anúncio rápido; escala para milhares de membros em segundos.'],
+          ['Sorteio / Evento Patrocinado', 'Gera bilhetes verificados para quem participa e permite sortear o vencedor aleatoriamente com 1 clique.'],
+          ['Canal de Divulgação Patrocinado', 'Mantém o canal trancado e libera permissão temporária de postagem após o anúncio, revogando automaticamente depois.'],
+          ['Modo IA Livre', 'Descreva qualquer ideia de monetização em texto livre e a IA cria a mecânica, redige os cartões e prepara até 4 canais extras.'],
+        ],
+        ctrl_1_t: 'Painel Privado & Cargos Imunes',
+        ctrl_1_d: 'Visualizações e cliques em tempo real, edição ao vivo, canal de logs, pausa em 1 clique e até 10 cargos imunes (+ Dono, Admins e Bots).',
+        ctrl_2_t: 'Desbloqueio em 1 Clique & Entrega Auto',
+        ctrl_2_d: 'Contador regressivo protegido contra burla, entrega automática de cargo ou conteúdo dentro do Discord e retorno direto ao canal original.',
+        ctrl_3_t: 'Idioma Automático & Limpeza Segura',
+        ctrl_3_d: 'Detecta automaticamente o idioma do Discord de cada membro e restaura permissões com 1 clique caso decida desligar uma trava.',
+        tr_eyebrow: 'Transparência On-Chain',
+        tr_title: 'Feito para durar: 2,5% do Criador Travados na Streamflow',
+        tr_desc: "$ZINHS é um token de lançamento justo na Pump.fun criado para sustentar a infraestrutura e expansão global do ZINH'S BOT. Todas as carteiras do projeto e a trava são públicas e verificáveis.",
+        tok_sup_l: 'Suprimento Total & Segurança',
+        tok_sup_d: 'Lançamento justo na Pump.fun. Mint Authority e Freeze Authority revogadas permanentemente. Taxa de token 0%.',
+        tok_lock_l: 'Alocação do Criador (2,5%)',
+        tok_lock_d: '100% da reserva de 2,5% do criador travada publicamente em contrato não-cancelável na Streamflow.',
+        tok_lock_pending: 'Link público da Streamflow publicado no lançamento',
+        tok_lock_ready: 'Verificar Trava de 2,5% na Streamflow →',
+        tok_wal_l: 'Carteiras Públicas do Projeto',
+        tok_wal_creator: 'Carteira Criadora (Pump.fun)',
+        tok_wal_treasury: 'Carteira de Tesouraria Travada',
+        try_title: 'Não acredite só na palavra — teste em 2 minutos',
+        try_desc: "Crie um servidor vazio de teste no Discord, adicione o ZINH'S BOT e rode /construir e /monetizar. Veja uma comunidade blindada nascer ao vivo antes de usar no seu servidor principal.",
+        try_cta_bot: "Adicionar ZINH'S BOT no Discord",
+        foot_note: 'Ativos digitais envolvem alto risco. Sempre confira o endereço do contrato on-chain.',
+      },
+    };
+
+    let currentLang = localStorage.getItem('zinhs_lang') || (navigator.language?.startsWith('pt') ? 'pt' : 'en');
+
+    function renderLang(lang) {
+      currentLang = lang === 'pt' ? 'pt' : 'en';
+      localStorage.setItem('zinhs_lang', currentLang);
+      document.documentElement.lang = currentLang === 'pt' ? 'pt-BR' : 'en';
+      const t = COPY[currentLang];
+
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (t[key]) el.textContent = t[key];
+      });
+
+      const tbody = document.getElementById('formats-tbody');
+      tbody.innerHTML = t.formats
+        .map(
+          ([title, desc]) =>
+            `<tr class="hover:bg-white/[0.02]"><td class="py-3.5 px-4 sm:px-5 font-semibold text-white whitespace-nowrap">${title}</td><td class="py-3.5 px-4 sm:px-5 text-zinc-400 leading-relaxed">${desc}</td></tr>`
+        )
+        .join('');
+
+      const btnEn = document.getElementById('btn-lang-en');
+      const btnPt = document.getElementById('btn-lang-pt');
+      btnEn.className = `px-2.5 py-1 rounded-md font-semibold transition cursor-pointer ${currentLang === 'en' ? 'bg-emerald-500 text-zinc-950' : 'text-zinc-400 hover:text-white'}`;
+      btnPt.className = `px-2.5 py-1 rounded-md font-semibold transition cursor-pointer ${currentLang === 'pt' ? 'bg-emerald-500 text-zinc-950' : 'text-zinc-400 hover:text-white'}`;
+
+      // Dynamic config fields
+      const caEl = document.getElementById('ca-display');
+      const copyBtn = document.getElementById('btn-copy-ca');
+      if (SITE_CONFIG.contractAddress) {
+        caEl.textContent = SITE_CONFIG.contractAddress;
+        copyBtn.disabled = false;
+      } else {
+        caEl.textContent = t.ca_soon;
+        copyBtn.disabled = true;
+      }
+
+      const lockLink = document.getElementById('streamflow-card-link');
+      const lockLabel = document.getElementById('streamflow-card-label');
+      if (SITE_CONFIG.streamflowLockUrl) {
+        lockLink.href = SITE_CONFIG.streamflowLockUrl;
+        lockLabel.textContent = t.tok_lock_ready;
+        document.getElementById('hero-lock-link').href = SITE_CONFIG.streamflowLockUrl;
+        document.getElementById('hero-lock-link').target = '_blank';
+      } else {
+        lockLink.href = '#transparency';
+        lockLabel.textContent = t.tok_lock_pending;
+      }
+
+      document.getElementById('wallet-creator-display').textContent = SITE_CONFIG.creatorWallet || (currentLang === 'pt' ? 'Publicado no lançamento' : 'Published at launch');
+      document.getElementById('wallet-treasury-display').textContent = SITE_CONFIG.treasuryWallet || '—';
+    }
+
+    // Wire static links
+    document.getElementById('yr').textContent = new Date().getFullYear();
+    ['nav-x-link', 'hero-x-link', 'footer-x-link', 'foot-x'].forEach((id) => {
+      document.getElementById(id).href = SITE_CONFIG.twitterUrl;
+    });
+    ['hero-pump-link', 'foot-pump'].forEach((id) => {
+      document.getElementById(id).href = SITE_CONFIG.pumpFunUrl;
+    });
+    ['nav-bot-link', 'footer-bot-link'].forEach((id) => {
+      document.getElementById(id).href = SITE_CONFIG.discordInviteUrl;
+    });
+    if (SITE_CONFIG.contractAddress) {
+      document.getElementById('foot-solscan').href = `https://solscan.io/token/${SITE_CONFIG.contractAddress}`;
+    }
+
+    document.getElementById('btn-lang-en').addEventListener('click', () => renderLang('en'));
+    document.getElementById('btn-lang-pt').addEventListener('click', () => renderLang('pt'));
+    document.getElementById('btn-copy-ca').addEventListener('click', async () => {
+      if (!SITE_CONFIG.contractAddress) return;
+      await navigator.clipboard.writeText(SITE_CONFIG.contractAddress);
+      const btn = document.getElementById('btn-copy-ca');
+      btn.textContent = COPY[currentLang].btn_copied;
+      setTimeout(() => (btn.textContent = COPY[currentLang].btn_copy), 1800);
+    });
+
+    renderLang(currentLang);
+  </script>
+</body>
+</html>
